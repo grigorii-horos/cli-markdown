@@ -19,8 +19,10 @@ npm i -g cli-markdown
 ## Example
 
 ```sh
-md demo.md
+markdown demo.md
 ```
+
+On Windows, use `markdown` because `md` can create a directory instead.
 
 This will produce the following:
 
@@ -35,7 +37,7 @@ npm i cli-markdown
 ```
 
 ```js
-const cliMd = require('cli-markdown');
+import cliMd from 'cli-markdown';
 
 const md = '# Hello World'
 
